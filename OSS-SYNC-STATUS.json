@@ -1,0 +1,9 @@
+{
+  "component": "Core",
+  "status": "failed",
+  "started_at_utc": "2027-01-01T10:14:44Z",
+  "files_verified": {},
+  "error": "Refusing to overwrite unexpected modified file src/CZ/Core/CZDate.cpp: current sha256=80ba6ff34b10a820bbfd90f2f22fb57a7b7a14b5aa48380f36d6866c817aaea3",
+  "traceback": "Traceback (most recent call last):\n  File \"/tmp/sync-kit/sync-kit/run_fork_sync.py\", line 81, in main\n    raise RuntimeError(f\"Refusing to overwrite unexpected modified file {rel}: current sha256={actual_cur}\")\nRuntimeError: Refusing to overwrite unexpected modified file src/CZ/Core/CZDate.cpp: current sha256=80ba6ff34b10a820bbfd90f2f22fb57a7b7a14b5aa48380f36d6866c817aaea3\n",
+  "finished_at_utc": "2027-01-01T10:14:44Z"
+}
