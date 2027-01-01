@@ -1,0 +1,22 @@
+diff --git a/src/CZ/Core/CZDate.cpp b/src/CZ/Core/CZDate.cpp
+index 123e54c..778fbbc 100644
+--- a/src/CZ/Core/CZDate.cpp
++++ b/src/CZ/Core/CZDate.cpp
+@@ -316,6 +316,17 @@ std::string ClockText() noexcept
+             break;
+         }
+ 
++    // Chinese: the glibc abbreviations are bare ("五", "1月", "1"), so the
++    // 星期 / 日 markers are added here ("星期五 1月1日 15:40")
++    if (lang.starts_with("zh"))
++    {
++        static constexpr const char *weekdays[] { "日", "一", "二", "三", "四", "五", "六" };
++
++        return "星期" + std::string(weekdays[local.tm_wday % 7]) + " "
++               + std::to_string(local.tm_mon + 1) + "月" + std::to_string(local.tm_mday) + "日 "
++               + hour;
++    }
++
+     // Spanish: day before month and the abbreviation's period ("Mar 10 nov. 11:52")
+     if (lang.starts_with("es"))
+     {
