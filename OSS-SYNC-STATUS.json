@@ -1,9 +1,18 @@
 {
   "component": "Core",
-  "status": "failed",
-  "started_at_utc": "2027-01-01T10:14:44Z",
-  "files_verified": {},
-  "error": "Refusing to overwrite unexpected modified file src/CZ/Core/CZDate.cpp: current sha256=80ba6ff34b10a820bbfd90f2f22fb57a7b7a14b5aa48380f36d6866c817aaea3",
-  "traceback": "Traceback (most recent call last):\n  File \"/tmp/sync-kit/sync-kit/run_fork_sync.py\", line 81, in main\n    raise RuntimeError(f\"Refusing to overwrite unexpected modified file {rel}: current sha256={actual_cur}\")\nRuntimeError: Refusing to overwrite unexpected modified file src/CZ/Core/CZDate.cpp: current sha256=80ba6ff34b10a820bbfd90f2f22fb57a7b7a14b5aa48380f36d6866c817aaea3\n",
-  "finished_at_utc": "2027-01-01T10:14:44Z"
+  "status": "success",
+  "started_at_utc": "2027-01-01T10:18:21Z",
+  "files_verified": {
+    "src/CZ/Core/CZDate.cpp": "ca8a74ccb32366030b99209e5bd46d9cd5f4db16e517edad1eaa29f4bf3906ef"
+  },
+  "bundle_sha256_downloaded": "fc33e58d72db56da73059ad78f2909148a292431a65c64a0f30e96727bd7ba9e",
+  "inner_manifest_ok_files": 35,
+  "source_commit_sha": "72fbf54bd551ac7e516817e3552fdbd18c03ed05",
+  "cleanup_files": [
+    ".github/workflows/oss-cdn-probe.yml",
+    "OSS-SYNC-PROBE.md",
+    "oss-sync",
+    ".github/workflows/apply-cuarzo-012.yml"
+  ],
+  "finished_at_utc": "2027-01-01T10:18:25Z"
 }
